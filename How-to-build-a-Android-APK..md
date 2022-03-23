@@ -60,11 +60,13 @@ And edit `source.dir` in `buildozer.spec` file.
 # Step-6: Pack it for Android.
 
 ```bash
-buildozer android release
+BUILDOZER_ALLOW_ORG_TEST_DOMAIN=1 buildozer android release
 ```
+> note: Add an environment variable -- BUILDOZER_ALLOW_ORG_TEST_DOMAIN, because I hadn't changed the `package.domain` in `buildozer.spec`.
 
 It will try to Download SDKs for Android to `$HOME/.buildozer`.  If you see the Android's SDK License(Terms and Conditions), type (Y)es to accept the license.  It also will build something at `<PROJECT_ROOT>/.buildozer`
 
+After all finish, the APK will be in bin directory.
 
 # Q&A
 
