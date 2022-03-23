@@ -66,7 +66,9 @@ BUILDOZER_ALLOW_ORG_TEST_DOMAIN=1 buildozer android release
 
 It will try to Download SDKs for Android to `$HOME/.buildozer`.  If you see the Android's SDK License(Terms and Conditions), type (Y)es to accept the license.  It also will build something at `<PROJECT_ROOT>/.buildozer`
 
-After all finish, the APK will be in bin directory.
+After all finish, the APK/AAB will be in bin directory.
+
+> note: [2022-03-23] I build a `aab` which is new Android APP format in this time.
 
 # Q&A
 
